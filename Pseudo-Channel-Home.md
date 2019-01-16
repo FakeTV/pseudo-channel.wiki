@@ -1,0 +1,1 @@
+Psuedo Channel is a python script that communicates with the Plex server through the API, to coordinate scheduled playback on a defined client. Once set up, it will read the defined schedule to build each day's schedule and inject commercials into the breaks between shows and movies.
